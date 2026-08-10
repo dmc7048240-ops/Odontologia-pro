@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>DentalPrime | Clínica Odontológica Premium — Excelência em Saúde Bucal</title>
+<meta name="description" content="Clínica odontológica premium com tecnologia de ponta, implantes, ortodontia, clareamento e atendimento humanizado. Agende sua avaliação gratuita.">
+<meta name="keywords" content="clínica odontológica, dentista, implante dentário, clareamento dental, ortodontia, facetas de porcelana, odontologia premium">
+<meta name="author" content="DentalPrime">
+<meta name="theme-color" content="#1565C0">
+<link rel="canonical" href="https://www.dentalprime.com.br/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="DentalPrime | Clínica Odontológica Premium">
+<meta property="og:description" content="Seu sorriso merece o melhor cuidado. Tecnologia, conforto e excelência para transformar sua saúde bucal.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="dns-prefetch" href="https://images.unsplash.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦷</text></svg>">
+
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "DentalPrime Clínica Odontológica",
+  "image": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95",
+  "telephone": "+55-11-4002-8933",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Paulista, 2000",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "postalCode": "01310-000",
+    "addressCountry": "BR"
+  },
+  "openingHours": "Mo-Sa 08:00-20:00",
+  "priceRange": "$$$"
+}
+</script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-tooth">🦷</div>
+  <span>DentalPrime</span>
+</div>
+
+<!-- ===================== CURSOR CUSTOMIZADO ===================== -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ===================== SVG SPRITE ===================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <symbol id="icon-tooth" viewBox="0 0 24 24"><path d="M12 2c4 0 6 2.5 6 6 0 3-1.5 4-2 8-.3 2.5-1.5 4-2.5 4s-1.2-2-1.5-3-.6-1.5-1-1.5-.7.5-1 1.5-.5 3-1.5 3-2.2-1.5-2.5-4c-.5-4-2-5-2-8 0-3.5 2-6 6-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-shine" viewBox="0 0 24 24"><path d="M12 2l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-implant" viewBox="0 0 24 24"><path d="M12 2v6M9 8h6l-1 12h-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 11h6M9 14h6M9 17h6" stroke="currentColor" stroke-width="1.2"/></symbol>
+  <symbol id="icon-braces" viewBox="0 0 24 24"><path d="M4 8c0 6 2 10 8 10s8-4 8-10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 8h12M7 11h10M8 14h8" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="icon-veneer" viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 4v16M15 4v16" stroke="currentColor" stroke-width="1"/></symbol>
+  <symbol id="icon-facet" viewBox="0 0 24 24"><path d="M12 3l7 4v6c0 4-3 7-7 8-4-1-7-4-7-8V7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-canal" viewBox="0 0 24 24"><path d="M12 3v18M9 6l3-3 3 3M8 12h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="icon-extraction" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="icon-prosthesis" viewBox="0 0 24 24"><path d="M4 10c0-3 4-5 8-5s8 2 8 5-3 4-8 4-8-1-8-4z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 14c0 3 2.5 5 6 5s6-2 6-5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="icon-kid" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="icon-harmony" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="icon-perio" viewBox="0 0 24 24"><path d="M12 3c4 2 7 5 7 9a7 7 0 0 1-14 0c0-4 3-7 7-9z" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="icon-endo" viewBox="0 0 24 24"><path d="M12 2v20M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="icon-surgery" viewBox="0 0 24 24"><path d="M4 20L18 6l2 2L6 22z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 6l4-4 3 3-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="icon-scan" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 9h18M3 15h18" stroke="currentColor" stroke-width="1.2"/></symbol>
+  <symbol id="icon-3d" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 7l9 5 9-5M12 22V12" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="icon-ac" viewBox="0 0 24 24"><path d="M3 8h18M5 8v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 12v4M12 12v4M15 12v4" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="icon-urgent" viewBox="0 0 24 24"><path d="M12 2l10 18H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9v5M12 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9C.7 8.2 2.4 4 6.5 4 9 4 11 5.7 12 7c1-1.3 3-3 5.5-3 4.1 0 5.8 4.2 4 8-2.5 4.5-9.5 9-9.5 9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l4 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M12 22s7-7.5 7-13a7 7 0 0 0-14 0c0 5.5 7 13 7 13z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-arrows-h" viewBox="0 0 24 24"><path d="M3 12h18M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs>
+</svg>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo" aria-label="DentalPrime Início">
+      <span class="logo-icon"><svg width="26" height="26"><use href="#icon-tooth"/></svg></span>
+      Dental<span class="logo-plus">Prime</span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Navegação principal">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#tratamentos" class="nav-link">Tratamentos</a></li>
+        <li><a href="#especialistas" class="nav-link">Especialistas</a></li>
+        <li><a href="#antes-depois" class="nav-link">Antes e Depois</a></li>
+        <li><a href="#galeria" class="nav-link">Galeria</a></li>
+        <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+        <li><a href="#agendamento" class="nav-link">Agendamento</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+        <span id="themeIcon">🌙</span>
+      </button>
+      <a href="#agendamento" class="btn btn-primary btn-sm">Agendar Consulta</a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+
+<!-- ===================== HERO ===================== -->
+<section id="home" class="hero">
+  <div class="hero-media" data-parallax aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1920&q=80" alt="" class="hero-img">
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="container hero-content">
+    <p class="eyebrow reveal" data-reveal="fade-up">Odontologia de excelência</p>
+    <h1 class="hero-title reveal" data-reveal="fade-up" data-delay="100">
+      Seu sorriso merece o <span class="text-gradient">melhor cuidado</span>.
+    </h1>
+    <p class="hero-subtitle reveal" data-reveal="fade-up" data-delay="200">
+      Tecnologia, conforto e excelência para transformar sua saúde bucal.
+    </p>
+    <div class="hero-actions reveal" data-reveal="fade-up" data-delay="300">
+      <a href="#agendamento" class="btn btn-primary btn-glow">Agendar Consulta</a>
+      <a href="#tratamentos" class="btn btn-outline-light">Conheça Nossos Tratamentos</a>
+    </div>
+  </div>
+
+  <a href="#dashboard" class="scroll-indicator" aria-label="Rolar para baixo"><span></span></a>
+
+  <div class="floating-badge badge-1 floating" aria-hidden="true">✨ Clareamento a Laser</div>
+  <div class="floating-badge badge-2 floating-delay" aria-hidden="true">🦷 Implantes Digitais</div>
+  <div class="floating-badge badge-3 floating" aria-hidden="true">📸 Scanner 3D Intraoral</div>
+</section>
+
+<!-- ===================== DASHBOARD DE CREDIBILIDADE ===================== -->
+<section id="dashboard" class="dashboard-section">
+  <div class="container">
+    <div class="dashboard-grid">
+      <div class="stat-card reveal" data-reveal="zoom">
+        <span class="stat-icon">😊</span>
+        <span class="stat-number" data-target="15000">0</span><span class="stat-suffix">+</span>
+        <p>Pacientes Atendidos</p>
+      </div>
+      <div class="stat-card reveal" data-reveal="zoom" data-delay="100">
+        <span class="stat-icon">⭐</span>
+        <span class="stat-number" data-target="4.9" data-decimal="1">0</span>
+        <p>Avaliação Média / 5</p>
+      </div>
+      <div class="stat-card reveal" data-reveal="zoom" data-delay="200">
+        <span class="stat-icon">🏆</span>
+        <span class="stat-number" data-target="18">0</span><span class="stat-suffix">+</span>
+        <p>Anos de Experiência</p>
+      </div>
+      <div class="stat-card reveal" data-reveal="zoom" data-delay="300">
+        <span class="stat-icon">👨‍⚕️</span>
+        <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+        <p>Especialistas</p>
+      </div>
+      <div class="stat-card reveal" data-reveal="zoom" data-delay="400">
+        <span class="stat-icon">😁</span>
+        <span class="stat-number" data-target="8000">0</span><span class="stat-suffix">+</span>
+        <p>Sorrisos Transformados</p>
+      </div>
+    </div>
+
+    <div class="progress-wrap reveal" data-reveal="fade-up">
+      <div class="progress-item">
+        <div class="progress-label"><span>Satisfação dos Pacientes</span><span class="progress-value">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-percent="98"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-label"><span>Tratamentos Concluídos</span><span class="progress-value">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-percent="95"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-label"><span>Consultas Realizadas</span><span class="progress-value">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-percent="99"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-label"><span>Índice de Recomendação</span><span class="progress-value">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-percent="96"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRATAMENTOS ===================== -->
+<section id="tratamentos" class="section">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">O que oferecemos</p>
+      <h2>Nossos Tratamentos</h2>
+      <p class="section-desc">Soluções completas em odontologia, unindo tecnologia de ponta e cuidado humanizado.</p>
+    </div>
+    <div class="cards-grid" id="treatmentsGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== DIFERENCIAIS ===================== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Por que nos escolher</p>
+      <h2>Diferenciais da Clínica</h2>
+    </div>
+    <div class="diff-grid" id="diffGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== ESPECIALISTAS ===================== -->
+<section id="especialistas" class="section">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Profissionais renomados</p>
+      <h2>Nossos Especialistas</h2>
+      <p class="section-desc">Dentistas experientes, especializados e comprometidos com a excelência em cada atendimento.</p>
+    </div>
+    <div class="team-grid" id="teamGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== ANTES E DEPOIS ===================== -->
+<section id="antes-depois" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Resultados reais</p>
+      <h2>Antes e Depois</h2>
+      <p class="section-desc">Arraste o controle deslizante e veja a transformação dos nossos pacientes.</p>
+    </div>
+
+    <div class="ba-tabs" id="baTabs"></div>
+
+    <div class="ba-slider" id="baSlider">
+      <div class="ba-img-wrap">
+        <img src="" alt="Depois do tratamento" id="baAfter" class="ba-img ba-after">
+        <div class="ba-before-wrap" id="baBeforeWrap">
+          <img src="" alt="Antes do tratamento" id="baBefore" class="ba-img ba-before">
+        </div>
+        <div class="ba-handle" id="baHandle">
+          <svg width="18" height="18"><use href="#icon-arrows-h"/></svg>
+        </div>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" class="ba-range" aria-label="Controle deslizante antes e depois">
+      <span class="ba-tag ba-tag-before">Antes</span>
+      <span class="ba-tag ba-tag-after">Depois</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SOBRE A CLÍNICA ===================== -->
+<section id="sobre" class="section about-section">
+  <div class="container about-grid">
+    <div class="about-media reveal" data-reveal="slide-right">
+      <img data-src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Recepção sofisticada da clínica DentalPrime" class="lazy" loading="lazy">
+      <div class="about-badge"><strong>+18</strong><span>anos transformando sorrisos</span></div>
+    </div>
+
+    <div class="about-content reveal" data-reveal="slide-left">
+      <p class="eyebrow">Quem somos</p>
+      <h2>Uma clínica pensada para o seu bem-estar</h2>
+      <p>Desde 2006, a DentalPrime combina odontologia de alta tecnologia com um ambiente sofisticado, limpo e acolhedor. Nossa missão é oferecer tratamentos precisos, indolores e transformadores, elevando a autoestima e a saúde bucal de cada paciente.</p>
+
+      <div class="about-values">
+        <div class="value-item">
+          <svg width="22" height="22"><use href="#icon-heart"/></svg>
+          <div><strong>Missão</strong><p>Proporcionar saúde bucal e sorrisos confiantes com tecnologia e cuidado humano.</p></div>
+        </div>
+        <div class="value-item">
+          <svg width="22" height="22"><use href="#icon-check"/></svg>
+          <div><strong>Valores</strong><p>Ética, precisão, inovação, transparência e excelência clínica.</p></div>
+        </div>
+        <div class="value-item">
+          <svg width="22" height="22"><use href="#icon-scan"/></svg>
+          <div><strong>Estrutura</strong><p>Scanner intraoral, radiografia digital, tecnologia 3D e laboratório próprio.</p></div>
+        </div>
+      </div>
+
+      <div class="certifications">
+        <span class="cert-badge">🏅 CRO Certificado</span>
+        <span class="cert-badge">🦷 ISO 9001 Odontológica</span>
+        <span class="cert-badge">⭐ Selo Excelência 2024</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALERIA ===================== -->
+<section id="galeria" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Conheça nosso espaço</p>
+      <h2>Galeria</h2>
+      <p class="section-desc">Um ambiente moderno, climatizado e projetado para o seu conforto.</p>
+    </div>
+    <div class="masonry-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== PROMOÇÕES ===================== -->
+<section id="promocoes" class="section">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Ofertas exclusivas</p>
+      <h2>Promoções</h2>
+      <p class="section-desc">Condições especiais por tempo limitado para cuidar do seu sorriso.</p>
+    </div>
+    <div class="promo-grid" id="promoGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== AVALIAÇÕES ===================== -->
+<section id="avaliacoes" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Depoimentos</p>
+      <h2>O Que Dizem Nossos Pacientes</h2>
+    </div>
+
+    <div class="testimonial-carousel" id="testimonialCarousel">
+      <div class="testimonial-track" id="testimonialTrack"></div>
+      <button class="carousel-btn prev" id="testPrev" aria-label="Depoimento anterior">‹</button>
+      <button class="carousel-btn next" id="testNext" aria-label="Próximo depoimento">›</button>
+      <div class="carousel-dots" id="testDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AGENDAMENTO ===================== -->
+<section id="agendamento" class="section">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Agendamento inteligente</p>
+      <h2>Agende sua Consulta</h2>
+      <p class="section-desc">Preencha o formulário e nossa equipe confirmará seu horário rapidamente.</p>
+    </div>
+
+    <form id="bookingForm" class="glass-form reveal" data-reveal="fade-up" novalidate>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="bName">Nome *</label>
+          <input type="text" id="bName" name="bName" required minlength="3" placeholder="Seu nome completo">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="bEmail">E-mail *</label>
+          <input type="email" id="bEmail" name="bEmail" required placeholder="seuemail@exemplo.com">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="bPhone">Telefone *</label>
+          <input type="tel" id="bPhone" name="bPhone" required placeholder="(00) 00000-0000">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="bTreatment">Tratamento desejado *</label>
+          <select id="bTreatment" name="bTreatment" required>
+            <option value="">Selecione</option>
+            <option>Limpeza Dental</option><option>Clareamento</option><option>Implantes</option>
+            <option>Ortodontia</option><option>Lentes de Contato Dental</option><option>Facetas</option>
+            <option>Canal</option><option>Extração</option><option>Prótese</option>
+            <option>Odontopediatria</option><option>Harmonização Orofacial</option>
+            <option>Periodontia</option><option>Endodontia</option><option>Cirurgia Oral</option>
+          </select>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="bDentist">Dentista</label>
+          <select id="bDentist" name="bDentist">
+            <option value="">Sem preferência</option>
+            <option>Dra. Fernanda Martins</option>
+            <option>Dr. Lucas Andrade</option>
+            <option>Dra. Patrícia Gomes</option>
+            <option>Dr. Marcelo Teixeira</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="bDate">Data *</label>
+          <input type="date" id="bDate" name="bDate" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="bTime">Horário *</label>
+          <input type="time" id="bTime" name="bTime" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group form-group-full">
+          <label for="bNotes">Observações</label>
+          <textarea id="bNotes" name="bNotes" rows="3" placeholder="Conte-nos algo importante sobre seu atendimento"></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block"><span>Confirmar Agendamento</span></button>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== LOCALIZAÇÃO ===================== -->
+<section id="localizacao" class="section section-alt">
+  <div class="container location-grid">
+    <div class="location-info reveal" data-reveal="slide-right">
+      <p class="eyebrow">Onde estamos</p>
+      <h2>Localização &amp; Horários</h2>
+      <ul class="info-list">
+        <li><svg width="20" height="20"><use href="#icon-pin"/></svg> Av. Paulista, 2000 — São Paulo, SP</li>
+        <li><svg width="20" height="20"><use href="#icon-clock"/></svg> Seg–Sáb: 08h às 20h</li>
+        <li>📞 (11) 4002-8933</li>
+        <li>💬 WhatsApp: (11) 99999-7777</li>
+        <li>📷 @dentalprime.oficial</li>
+      </ul>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Av+Paulista+2000+S%C3%A3o+Paulo" target="_blank" rel="noopener" class="btn btn-primary">Como Chegar</a>
+    </div>
+    <div class="location-map reveal" data-reveal="slide-left">
+      <iframe
+        src="https://www.google.com/maps?q=Avenida%20Paulista%2C%202000%2C%20S%C3%A3o%20Paulo&output=embed"
+        width="100%" height="100%" style="border:0" allowfullscreen loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Mapa de localização da DentalPrime"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2>Perguntas Frequentes</h2>
+    </div>
+    <div class="accordion" id="faqAccordion"></div>
+  </div>
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section id="contato" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal" data-reveal="fade-up">
+      <p class="eyebrow">Fale conosco</p>
+      <h2>Entre em Contato</h2>
+    </div>
+
+    <form id="contactForm" class="glass-form contact-form reveal" data-reveal="fade-up" novalidate>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="cName">Nome *</label>
+          <input type="text" id="cName" name="cName" required minlength="3">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="cEmail">E-mail *</label>
+          <input type="email" id="cEmail" name="cEmail" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="cPhone">Telefone *</label>
+          <input type="tel" id="cPhone" name="cPhone" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group form-group-full">
+          <label for="cMessage">Mensagem *</label>
+          <textarea id="cMessage" name="cMessage" rows="4" required minlength="10"></textarea>
+          <span class="error-msg"></span>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo footer-logo"><svg width="24" height="24"><use href="#icon-tooth"/></svg> Dental<span class="logo-plus">Prime</span></a>
+      <p>Odontologia premium, com tecnologia e cuidado humano, para transformar o seu sorriso.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+    <div>
+      <h3>Navegação</h3>
+      <ul class="footer-links">
+        <li><a href="#tratamentos">Tratamentos</a></li>
+        <li><a href="#especialistas">Especialistas</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#agendamento">Agendamento</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Institucional</h3>
+      <ul class="footer-links">
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+        <li><a href="#promocoes">Promoções</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <p>Av. Paulista, 2000 — São Paulo, SP</p>
+      <p>(11) 4002-8933</p>
+      <p>contato@dentalprime.com.br</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> DentalPrime Clínica Odontológica. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/5511999997777" target="_blank" rel="noopener" class="whatsapp-float pulse" aria-label="Falar no WhatsApp">💬</a>
+<button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagem">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">✕</button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Imagem anterior">‹</button>
+  <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Próxima imagem">›</button>
+</div>
+
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Fechar">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
